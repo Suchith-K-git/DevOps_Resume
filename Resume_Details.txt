@@ -1,6 +1,9 @@
 Overview
 ========
-DevOps Engineer with foundational experience in automation, cloud computing, and continuous integration. Skilled in AWS (EC2, S3, IAM, ASG, ALB), Jenkins, Git/GitHub, Docker, Linux, Shell scripting, and CI/CD pipeline design. Familiar with Terraform, Maven, and monitoring through CloudWatch. Passionate about optimizing deployment processes, improving system uptime, and implementing scalable solutions using modern DevOps tools and practices.
+DevOps Engineer with foundational experience in automation, cloud computing, and continuous integration. 
+Skilled in AWS (EC2, S3, IAM, ASG, ALB), Jenkins, Git/GitHub, Docker, Linux, Shell scripting, and CI/CD pipeline design. 
+Familiar with Terraform, Maven, and monitoring through CloudWatch. 
+Passionate about optimizing deployment processes, improving system uptime, and implementing scalable solutions using modern DevOps tools and practices.
 
 
 
