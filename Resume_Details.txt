@@ -1,0 +1,47 @@
+Overview
+========
+DevOps Engineer with foundational experience in automation, cloud computing, and continuous integration. Skilled in AWS (EC2, S3, IAM, ASG, ALB), Jenkins, Git/GitHub, Docker, Linux, Shell scripting, and CI/CD pipeline design. Familiar with Terraform, Maven, and monitoring through CloudWatch. Passionate about optimizing deployment processes, improving system uptime, and implementing scalable solutions using modern DevOps tools and practices.
+
+
+
+Highly Available Web Application using ASG & ALB
+================================================
+
+* Deployed a web application in an Auto Scaling Group across multiple AZs for high availability.
+
+* Integrated ASG with Application Load Balancer for dynamic traffic distribution.
+
+* Configured target tracking scaling (CPU 50% threshold).
+
+* Validated scaling behavior with stress testing tools.
+
+
+Jenkins CI/CD Pipeline (Maven, SonarQube, Nexus, Tomcat)
+========================================================
+
+• Built an end-to-end CI/CD pipeline in Jenkins using a Scripted Jenkinsfile (Groovy).
+
+• Integrated Maven for builds, SonarQube for code quality checks, and Nexus for artifact storage.
+
+• Automated application deployment to Apache Tomcat with versioned, tested artifacts.
+
+• Configured Git webhooks for automatic build triggers and added notifications for pipeline status.
+
+• Improved pipeline stability by validating artifacts, refining stages, and managing environment-specific parameters
+
+SKILLS
+======
+
+Cloud Platforms: AWS (EC2, S3, VPC, IAM, Lambda, SNS, CloudWatch, RDS, DynamoDB, CloudFront, Route 53, AWSCLI).
+
+Infrastructure as Code (IaC): Terraform
+
+CI/CD: Jenkins 
+
+Containerization and orchestration: : Docker, Kubernetes
+
+Servers Hosting: Nginx, Tomcat
+
+Version Control: Git, GitHub.
+
+Operating System: Ubuntu, AWS Linux.
